@@ -1,0 +1,178 @@
+@media(max-width:64rem){
+  /* 1020  */
+.features-details{
+  gap: 2rem;
+}
+
+ .features-portfolio-container{
+column-gap: 1.5rem;
+}
+
+}
+
+/* Medium Tablets */
+@media(max-width:60rem){
+  /* 960 */
+  h1{
+font-size: 6rem;
+  }
+h2{
+font-size: 3rem;
+}
+
+h3{
+  font-size: 2rem;
+}
+
+h5{
+  font-size: 1.5rem;
+}
+
+h2 +  p, h3 + p{
+  font-size: 1rem;
+}
+
+.nav-text{
+  margin-left: 5rem;
+}
+
+.nav-link{
+  margin-right: 5rem;
+}
+.features-details{
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+ .features-portfolio-container{
+grid-template-columns: repeat(2, 1fr);
+column-gap: 2rem;
+}
+
+.team-member{
+font-size: 1.5rem
+}
+.team-flex{
+  gap: 6.5rem;
+}
+
+}
+
+
+/* SM Phone Landscape */
+@media(max-width:48rem){
+  /* 763 */
+.hero{
+  margin-bottom: 10rem;
+}
+
+.features-services{
+  margin-top:-5rem;
+  margin-bottom:6rem;
+}
+
+/* .portfolio-section{
+  margin-top:-1.5rem;
+} */
+
+
+
+.team-flex{
+  gap: 5rem;
+}
+
+footer{
+  font-size: 1rem;
+}
+}
+
+
+
+@media(max-width:45rem){
+
+  .nav-link{
+  margin-right: 2rem;
+  gap: 1rem;
+  }
+
+ .nav-text{
+  margin-left: 1.5rem;
+  /* font-size: 1rem; */
+} 
+
+h1{
+  font-size: 4rem;
+  
+}
+
+
+  /* font-size: 0.9rem; */
+
+.hero-text{
+  font-size: 2.5rem;
+}
+
+/*
+.hero{
+  line-height: var(--line-height-tight);
+}
+
+
+  h1{
+    font-size: 4.5rem;
+  } */
+
+
+
+.btn{
+  padding:.5rem
+}
+   .features-portfolio-container{
+grid-template-columns: 1fr;
+
+row-gap: 2rem;
+}
+ .team-flex{
+  flex-direction: column;
+  gap: 6rem;
+ }
+
+.team-container{
+  margin-bottom: 8rem;
+}
+
+ .about-team-text{
+  margin-bottom: 2.5rem;
+ } 
+}
+
+/* Xs Phone Portrait */
+/* 530 */
+
+@media(max-width:33.4rem){
+    .nav-link{
+  margin-right: 1rem;
+ 
+  }
+
+ .nav-text{
+  margin-left: .5rem;
+  /* font-size: 1rem; */
+} 
+
+h1{
+line-height: 1;
+}
+
+.nav-text{
+  font-size: .8rem;
+}
+
+.nav-link{
+  font-size: .6rem;
+}
+.btn{
+  padding:0;
+  font-size: .9rem;
+}
+}
